@@ -1,0 +1,45 @@
+{
+  "follow_prompt": "🔔 아직 팔로우 안 하셨다면 팔로우해 주세요! 다음 꿀자료도 놓치지 않고 받아보실 수 있어요 💛",
+
+  "comment_rules": [
+    {
+      "keywords": ["공략집", "자료", "PDF"],
+      "dm_message": "안녕하세요! 요청하신 공략집 보내드려요 😊 아래 버튼을 눌러주세요!",
+      "public_reply": "DM으로 보내드렸어요! 확인해 주세요 📩",
+      "buttons": [
+        { "title": "📕 공략집 받기", "url": "https://example.com/guide" },
+        { "title": "💛 프로필 보러가기", "url": "https://instagram.com/내계정" }
+      ]
+    },
+    {
+      "keywords": ["링크", "어디서"],
+      "dm_message": "문의하신 링크 여기 있어요!",
+      "public_reply": "DM 확인해 주세요! 💌",
+      "buttons": [
+        { "title": "🔗 링크 열기", "url": "https://example.com" }
+      ]
+    }
+  ],
+
+  "dm_rules": [
+    {
+      "keywords": ["공략집", "자료"],
+      "reply": "공략집 링크 보내드려요! 아래 버튼 눌러주세요 👇",
+      "buttons": [
+        { "title": "📕 공략집 받기", "url": "https://example.com/guide" }
+      ]
+    },
+    {
+      "keywords": ["가격", "비용", "얼마"],
+      "reply": "가격 안내드릴게요! 자세한 내용은 아래에서 확인해 주세요 🙂",
+      "buttons": [
+        { "title": "💰 가격 안내", "url": "https://example.com/pricing" },
+        { "title": "📞 문의하기", "url": "https://example.com/contact" },
+        { "title": "💛 프로필", "url": "https://instagram.com/내계정" }
+      ]
+    }
+  ],
+
+  "default_dm_reply": "메시지 감사해요! 확인 후 빠르게 답변드릴게요 🙌",
+  "default_dm_buttons": []
+}
